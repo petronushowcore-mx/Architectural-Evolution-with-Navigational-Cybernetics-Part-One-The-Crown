@@ -44,7 +44,7 @@ python -B harness/gate_en.py
 python -B harness/gate_en.py --teeth
 ```
 
-Green means that all 12 structural checks pass and all 17 registered mutations behave as declared. No dependencies and no build step are required — Python 3 standard library only.
+Green means that all 12 structural checks pass and all 17 registered mutations behave as declared. What green does **not** mean: the gate reads the manuscript, not the world it argues about. It checks that the text is well formed against its own declared contract — delimiters, heading sequence, editorial residue, the declaration contract — and that each of those checks fails on a targeted change. Whether the architecture the manuscript proposes is the right one is argued in the manuscript and settled nowhere in this harness. No dependencies and no build step are required — Python 3 standard library only.
 
 ## Recommended reading order
 
