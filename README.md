@@ -9,6 +9,8 @@
 [![Mutation battery](https://img.shields.io/badge/mutations-17%2F17-e36209)](#verification-harness)
 [![NC2.5 anchor](https://img.shields.io/badge/NC2.5%20v2.1-10.17605%2FOSF.IO%2FNHTC5-0969da)](https://doi.org/10.17605/OSF.IO/NHTC5)
 
+> GitHub shows only part of the formulas in the main text. [The article on petronus.eu](https://petronus.eu/blog/crown-of-evolution/) shows all of them.
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/petronushowcore-mx/Architectural-Evolution-with-Navigational-Cybernetics-Part-One-The-Crown@main/docs/architecture.svg" alt="Diagram: Operator Zero projects through a forming field into the Unit; each line's crown is a front of retained continuations, not a summit; metamorphosis of a nested lower substrate narrows the admissible continuations of its upper substrate while the upper's own cost stays positive." width="720">
 </p>
